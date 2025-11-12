@@ -1,1 +1,20 @@
-### README
+# Gameloft Test Task
+
+A single-page React app with a product carousel and a shopping cart.
+
+## Tech Stack
+- **React 18** + **TypeScript**
+- **Vite** (dev server & build)
+- **Tailwind CSS** (styling)
+- **React Query** (data fetching from `/public/products.json`)
+- **framer-motion** (UI animations)
+- **sonner** (toast notifications)
+- Architecture: **Feature-Sliced Design (FSD)**
+
+**Node.js used:** `v21.7.1`
+
+## Quick Start
+```bash
+npm i
+npm run dev      # http://localhost:3000
+
