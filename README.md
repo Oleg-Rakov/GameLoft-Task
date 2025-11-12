@@ -11,7 +11,7 @@ A single-page React app with a product carousel and a shopping cart.
 - **sonner** (toast notifications)
 - Architecture: **Feature-Sliced Design (FSD)**
 
-**Node.js used:** `v21.7.1`
+**Node version used:** `v21.7.1`
 
 ## Demo: 
 https://funny-fenglisu-3fd902.netlify.app/
