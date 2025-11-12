@@ -13,6 +13,9 @@ A single-page React app with a product carousel and a shopping cart.
 
 **Node.js used:** `v21.7.1`
 
+## Demo: 
+https://funny-fenglisu-3fd902.netlify.app/
+
 ## Quick Start
 ```bash
 npm i
